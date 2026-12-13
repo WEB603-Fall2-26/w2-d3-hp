@@ -1,0 +1,13 @@
+.shop-header { background-color: #09a6c4; padding: 1.75rem clamp(0.9rem, 4vw, 2rem); }
+.shop-logo, .cart-link { color: #10272d; text-decoration: none; }
+.shop-logo { font-size: 1.5rem; font-weight: 600; }
+.cart-link { white-space: nowrap; }
+.shop-logo:hover, .cart-link:hover { text-decoration: underline; }
+.logo-mark { background: white; color: #087489; border-radius: 50%; padding: 0 0.25em; }
+.product { padding: 0.75rem clamp(0.8rem, 4vw, 2.5rem); }
+.product-photo { border: 0; background: transparent; padding: 0; cursor: zoom-in; }
+.product-photo img, .cart-product img { width: 100px; height: 84px; object-fit: contain; }
+.quantity { display: inline-block; min-width: 2rem; border: 1px solid #a7adb4; padding: 0.2rem; }
+.detail-photo { display: block; width: min(100%, 280px); height: 220px; object-fit: contain; margin: 0 auto 1rem; }
+.cart-view { max-width: 49rem; }
+.cart-product { width: 106px; }
